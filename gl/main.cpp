@@ -70,6 +70,9 @@ void keyboard(unsigned char key, GLint x, GLint y)
     case '-':
         speed = -90.f;
         break;
+
+    case ' ':
+        _exit(0);
         
     case '0':
         speed = 0.f;
@@ -103,7 +106,7 @@ int main(int argc, char** argv)
     glutInit(&argc, argv);
     glutInitWindowPosition(WindowPosition.x , WindowPosition.y);
     glutInitWindowSize(WindowSize.x, WindowSize.y);
-    glutInitDisplayMode(GLUT_RGBA | GLUT_SINGLE);
+    glutInitDisplayMode(GLUT_RGBA | GLUT_DOUBLE);
     glutCreateWindow("Rotate Triangle");
 
     glClearColor(0.f, 0.f, 0.f, 1.0f);
